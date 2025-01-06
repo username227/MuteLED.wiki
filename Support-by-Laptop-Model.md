@@ -1,0 +1,16 @@
+# Working Models
+This is a list of HP models which have been reported to work and not work with MuteLED. This list will be updated as more users report
+MuteLED has been reported by users to work on the following HP models:
+
+
+| Model                                    | Notes                                                                                                  |
+|------------------------------------------|--------------------------------------------------------------------------------------------------------|
+| HP ENVY x360 Convertible 15-ee1xxx       |                                           |
+| HP Pavilion Gaming Laptop 15z-ec0        | As of kernel 6.12, LED light support is build into the Kernel                                          |
+| HP Pavilion x360 2-in-1 Laptop 14-ek1xxx | with changes mentioned [here](https://github.com/username227/MuteLED/issues/1#issuecomment-2434926203) |
+
+MuteLED has been reported by users to NOT work on the following HP models:
+
+| Model                                    | Notes                                                                                                  |
+|------------------------------------------|--------------------------------------------------------------------------------------------------------|
+| HP Omen 16-xd0020AX                      | [User](https://github.com/username227/MuteLED/issues/1#issuecomment-2569460778) reported that the command used by MuteLED to activate LED did not work on this model |
