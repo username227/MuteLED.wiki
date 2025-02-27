@@ -8,6 +8,7 @@ MuteLED has been reported by users to work on the following HP models:
 | HP Envy x360 Convertible 15-ee1xxx       |                                                                                                        |
 | HP Pavilion Gaming Laptop 15z-ec0        | As of kernel 6.12, LED light support is built into the Kernel and this module is not necessary.        |
 | HP Pavilion x360 2-in-1 Laptop 14-ek1xxx | with changes mentioned [here](https://github.com/username227/MuteLED/issues/1#issuecomment-2434926203) |
+| HP EliteBook 835 G9                      |                                                                                                        |
 
 # Non-working Models
 MuteLED has been reported by users to NOT work on the following HP models:
