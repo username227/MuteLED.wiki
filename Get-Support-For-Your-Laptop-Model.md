@@ -20,8 +20,8 @@ Different HP laptops have different keymaps which identify the LED light that tu
 | To turn on the mute LED: | <code>sudo hda-verb /dev/snd/hwC1D0 0x20 0x500 0x7 && sudo hda-verb /dev/snd/hwC1D0 0x20 0x400 0x1</code> |
 | To turn off the mute LED: | <code>sudo hda-verb /dev/snd/hwC1D0 0x20 0x500 0x7 && sudo hda-verb /dev/snd/hwC1D0 0x20 0x400 0x0</code> |
 
-If any of these 3 sets of commands works, but the module does not work for you, please open a new issue with the following information:
-1) Your complete HP laptop mdoel number
+If any of these 3 sets of commands works, but the module does not work for you as written, please open a new issue with the following information:
+1) Your complete HP laptop model number
 2) Which of the three sets of commands worked for you.
 
 I will try to add support for your model number as quickly as possible.
