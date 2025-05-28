@@ -25,3 +25,6 @@ If any of these 3 sets of commands works, but the module does not work for you a
 2) Which of the three sets of commands worked for you.
 
 I will try to add support for your model number as quickly as possible.
+
+## Final Note
+If you discover that your mute LED light works with different commands, please open a new issue or report the details in Issue #1. These commands can also be added as an option in the script to get it to work for your model.
