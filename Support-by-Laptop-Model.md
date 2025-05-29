@@ -1,4 +1,7 @@
-This is a list of HP models which have been reported to work and not work with MuteLED. This list will be updated as more users report results.
+This is a list of HP models which have been reported to work with MuteLED. This list will be updated as more users report results.
+## Important
+If the module does not work by default with your laptop, please see [this wiki page](https://github.com/username227/MuteLED/wiki/Get-Support-For-Your-Laptop-Model) to test other commands that could help with your LED light. Follow the instructions there to test these commands and potentially obtain support for your HP laptop model.
+
 # Working Models
 MuteLED has been reported by users to work on the following HP models:
 
