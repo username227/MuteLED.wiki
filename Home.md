@@ -1,4 +1,7 @@
-# Wiki Table of Contents:
+
+<h1 align="center"> Welcome to the MuteLED Wiki</p>
+<h2 align="center">Wiki Table of Contents:</p>
+
 
 | Article Title | Description |
 |----------------|-------------|
