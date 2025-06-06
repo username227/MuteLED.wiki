@@ -1,4 +1,5 @@
 # Follow these instructions to see if support for your laptop model can easily be added to the script.
+### this needs to be updated for the latest version. I will update soon.
 
 
 Different HP laptops have different keymaps which identify the LED light that turns on when the system is muted. The commands in the readme are the default commands, as the feedback from the majority of users is that these commands work. However, there are some users who have reported different keymap commands that are needed. If one of the three sets of commands listed below works for you, then the script may not work automatically for you until your model information is added to the script. The commands are:
