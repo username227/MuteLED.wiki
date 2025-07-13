@@ -8,7 +8,8 @@ MuteLED has been reported by users to work on the following HP models:
 
 | Model                                    | Notes                                                                                                  |
 |------------------------------------------|--------------------------------------------------------------------------------------------------------|
-| HP EliteBook 835 G9                      |                                                                                                        |
+| HP 340S G7 Notebook PC | Support added as of v1.2.1 |
+| HP EliteBook 835 G9 | |
 | HP Envy x360 Convertible 15-ee1xxx       |                                                                                                        |
 | HP ENVY x360 2-in-1 Laptop 13-bf0xxx | |
 | HP Envy x360 2-in-1 Laptop 14-fa0470ng | |
@@ -22,4 +23,5 @@ MuteLED has been reported by users to work on the following HP models:
 | HP Pavilion Gaming Laptop 16-a06xxx | Reported by reddit user [here](https://www.reddit.com/r/linux/comments/1fqlpd1/comment/mqcs3k4/?context=3) |
 | HP Pavilion x360 2-in-1 Laptop 14-ek0xxx | |
 | HP Pavilion x360 2-in-1 Laptop 14-ek1xxx | |
+| HP Pavilion Plus Laptop 14-ew1xxx | |
 | HP Victus Gaming Laptop 15-fa0088ca | |
