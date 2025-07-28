@@ -20,6 +20,7 @@ MuteLED has been reported by users to work on the following HP models:
 | HP Pavilion Gaming Laptop 15z-ec0 | As of kernel 6.12, LED light support is built into the Kernel and this module is not necessary. |
 | HP Pavilion Gaming Laptop 15 dk-2096TX | |
 | HP Pavilion Gaming Laptop 15-ec1xxx | |
+| Hp Pavilion Gaming Laptop 15 ec-0043ax | Reported by reddit user [here](https://www.reddit.com/r/linux/comments/1fqlpd1/comment/n5lhhpj/?context=3) |
 | HP Pavilion Gaming Laptop 16-a06xxx | Reported by reddit user [here](https://www.reddit.com/r/linux/comments/1fqlpd1/comment/mqcs3k4/?context=3) |
 | HP Pavilion x360 2-in-1 Laptop 14-ek0xxx | |
 | HP Pavilion x360 2-in-1 Laptop 14-ek1xxx | |
