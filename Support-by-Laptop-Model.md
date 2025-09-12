@@ -13,6 +13,7 @@ MuteLED has been reported by users to work on the following HP models:
 | HP Envy x360 Convertible 15-ee1xxx       |                                                                                                        |
 | HP ENVY x360 2-in-1 Laptop 13-bf0xxx | |
 | HP Envy x360 2-in-1 Laptop 14-fa0470ng | |
+| HP Envy x360 2 in 1 Laptop-14-fa00xxxx | |
 | HP Laptop 15-dw4xxx | Support added as of v1.2.2 |
 | HP Laptop 15s-eq1xxx | Support added as of v1.0.0 |
 | HP Omen 16-xd0020AX | Support added as of v0.3.0 |
