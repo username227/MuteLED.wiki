@@ -8,6 +8,7 @@ MuteLED has been reported by users to work on the following HP models:
 
 | Model                                    | Notes                                                                                                  |
 |------------------------------------------|--------------------------------------------------------------------------------------------------------|
+| HP 255 15.6 inch G9 Notebook PC | |
 | HP 340S G7 Notebook PC | Support added as of v1.2.1 |
 | HP EliteBook 835 G9 | |
 | HP Envy x360 Convertible 15-ee1xxx       |                                                                                                        |
